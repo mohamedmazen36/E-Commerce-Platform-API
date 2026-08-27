@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\ECommercePlatform\\ECommercePlatform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\ECommercePlatform\\ECommercePlatform\\ECommercePlatform.DataAccess\\Context\\ECommercePlatformDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ECommercePlatform.DataAccess\\Context\\ECommercePlatformDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64FB143B-E396-48C1-A182-7E08114747BC}|ECommercePlatform.DataAccess\\ECommercePlatform.DataAccess.csproj|f:\\ecommerceplatform\\ecommerceplatform\\ecommerceplatform.dataaccess\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64FB143B-E396-48C1-A182-7E08114747BC}|ECommercePlatform.DataAccess\\ECommercePlatform.DataAccess.csproj|solutionrelative:ecommerceplatform.dataaccess\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B4152A7-5C9D-4C5A-BAC3-D2C87E13D297}|ECommercePlatform.Business\\ECommercePlatform.Business.csproj|f:\\ecommerceplatform\\ecommerceplatform\\ecommerceplatform.business\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B4152A7-5C9D-4C5A-BAC3-D2C87E13D297}|ECommercePlatform.Business\\ECommercePlatform.Business.csproj|solutionrelative:ecommerceplatform.business\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ECommercePlatformDbContext.cs",
+              "DocumentMoniker": "F:\\ECommercePlatform\\ECommercePlatform\\ECommercePlatform.DataAccess\\Context\\ECommercePlatformDbContext.cs",
+              "RelativeDocumentMoniker": "ECommercePlatform.DataAccess\\Context\\ECommercePlatformDbContext.cs",
+              "ToolTip": "F:\\ECommercePlatform\\ECommercePlatform\\ECommercePlatform.DataAccess\\Context\\ECommercePlatformDbContext.cs",
+              "RelativeToolTip": "ECommercePlatform.DataAccess\\Context\\ECommercePlatformDbContext.cs",
+              "ViewState": "AgIAAEUBAAAAAAAAAADwvxIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T17:16:20.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "F:\\ECommercePlatform\\ECommercePlatform\\ECommercePlatform.DataAccess\\Class1.cs",
+              "RelativeDocumentMoniker": "ECommercePlatform.DataAccess\\Class1.cs",
+              "ToolTip": "F:\\ECommercePlatform\\ECommercePlatform\\ECommercePlatform.DataAccess\\Class1.cs",
+              "RelativeToolTip": "ECommercePlatform.DataAccess\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T12:55:28.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "F:\\ECommercePlatform\\ECommercePlatform\\ECommercePlatform.Business\\Class1.cs",
+              "RelativeDocumentMoniker": "ECommercePlatform.Business\\Class1.cs",
+              "ToolTip": "F:\\ECommercePlatform\\ECommercePlatform\\ECommercePlatform.Business\\Class1.cs",
+              "RelativeToolTip": "ECommercePlatform.Business\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T12:54:56.089Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

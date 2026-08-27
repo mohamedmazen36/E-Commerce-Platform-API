@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ECommercePlatform.API/ECommercePlatform.API.csproj" />
+  <Project Path="ECommercePlatform.Business/ECommercePlatform.Business.csproj" />
+  <Project Path="ECommercePlatform.DataAccess/ECommercePlatform.DataAccess.csproj" />
+</Solution>

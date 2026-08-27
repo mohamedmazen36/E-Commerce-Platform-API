@@ -1,0 +1,14 @@
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\bin\Debug\net8.0\ECommercePlatform.DataAccess.deps.json
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\bin\Debug\net8.0\ECommercePlatform.DataAccess.runtimeconfig.json
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\bin\Debug\net8.0\ECommercePlatform.DataAccess.dll
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\bin\Debug\net8.0\ECommercePlatform.DataAccess.pdb
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\obj\Debug\net8.0\ECommercePlatform.DataAccess.csproj.AssemblyReference.cache
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\obj\Debug\net8.0\ECommercePlatform.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\obj\Debug\net8.0\ECommercePlatform.DataAccess.AssemblyInfoInputs.cache
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\obj\Debug\net8.0\ECommercePlatform.DataAccess.AssemblyInfo.cs
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\obj\Debug\net8.0\ECommercePlatform.DataAccess.csproj.CoreCompileInputs.cache
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\obj\Debug\net8.0\ECommercePlatform.DataAccess.dll
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\obj\Debug\net8.0\refint\ECommercePlatform.DataAccess.dll
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\obj\Debug\net8.0\ECommercePlatform.DataAccess.pdb
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\obj\Debug\net8.0\ECommercePlatform.DataAccess.genruntimeconfig.cache
+F:\ECommercePlatform\ECommercePlatform\ECommercePlatform.DataAccess\obj\Debug\net8.0\ref\ECommercePlatform.DataAccess.dll
